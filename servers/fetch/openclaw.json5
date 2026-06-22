@@ -1,0 +1,11 @@
+{
+  mcp: {
+    servers: {
+      fetch: {
+        command: "npx",
+        args: ["-y", "@modelcontextprotocol/server-fetch"],
+        enabled: true,
+      },
+    },
+  },
+}

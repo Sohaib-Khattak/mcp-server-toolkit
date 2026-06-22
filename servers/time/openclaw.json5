@@ -1,0 +1,11 @@
+{
+  mcp: {
+    servers: {
+      time: {
+        command: "npx",
+        args: ["-y", "time-mcp"],
+        enabled: true,
+      },
+    },
+  },
+}

@@ -1,0 +1,11 @@
+{
+  mcp: {
+    servers: {
+      websearch: {
+        command: "npx",
+        args: ["-y", "@zhafron/mcp-web-search"],
+        enabled: true,
+      },
+    },
+  },
+}

@@ -1,0 +1,15 @@
+{
+  mcp: {
+    servers: {
+      filesystem: {
+        command: "npx",
+        args: [
+          "-y",
+          "@modelcontextprotocol/server-filesystem",
+          "C:\\Users\\MA LAPTOP",
+        ],
+        enabled: true,
+      },
+    },
+  },
+}

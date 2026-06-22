@@ -3,10 +3,6 @@
     "time": {
       "command": "npx",
       "args": ["-y", "time-mcp"]
-    },
-    "websearch": {
-      "command": "npx",
-      "args": ["-y", "@zhafron/mcp-web-search"]
     }
   }
 }
